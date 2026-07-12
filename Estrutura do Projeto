@@ -1,0 +1,12 @@
+IA-Transfer-Learning/
+│
+├── README.md
+├── src/
+│   ├── transfer_learning.py
+│   └── utils.py
+├── data/
+│   └── dataset/   # suas imagens ou dataset escolhido
+├── docs/
+│   └── guia_instalacao.md
+├── requirements.txt
+└── .gitignore
