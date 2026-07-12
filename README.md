@@ -33,3 +33,8 @@ Você pode usar seu próprio dataset (ex.: fotos pessoais, animais, objetos) ou 
 2. Instale as dependências:
    ```bash
    pip install -r requirements.txt
+
+3. Execute o notebook ou script principal:
+
+bash
+python src/transfer_learning.py
